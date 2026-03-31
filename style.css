@@ -1,0 +1,56 @@
+body {
+    background: #0a0a0a; /* Darker gray background */
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav {
+    background: rgba(10, 10, 10, 0.8); /* Semi-transparent dark background */
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.logo {
+    font-size: 60px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { color: white; }
+    to { color: #38bdf8; }
+}
+
+.card {
+    background: rgba(20, 20, 20, 0.85); /* Dark card background */
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+h1, h2 {
+    color: #38bdf8;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(45deg, #38bdf8, #0ea5e9);
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.1);
+}

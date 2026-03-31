@@ -1,0 +1,44 @@
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">🏠 Home</a>
+        <a href="skills.html">⚽ Skills</a>
+        <a href="gym.html">💪 Gym</a>
+        <a href="football.html">📊 Tracker</a>
+    </nav>
+
+    <h1 class="page-title">📊 Training Tracker</h1>
+
+    <div class="card">
+        <h2>Log Your Training</h2>
+        <input id="jog" placeholder="Jogging minutes">
+        <input id="dribble" placeholder="Dribbling minutes">
+        <input id="shoot" placeholder="Shooting minutes">
+        <input id="pass" placeholder="Passing minutes">
+        <button onclick="saveData()">Save</button>
+    </div>
+
+    <div class="card">
+        <h2>Your Level</h2>
+        <p id="level"></p>
+    </div>
+
+    <canvas id="chart"></canvas>
+
+    <script src="script.js"></script>
+</body>:<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+
+</html>
